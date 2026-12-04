@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://bl58ai6epiai2"]
+
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="1_n2hul"]
+
+[resource]
+script = ExtResource("1_n2hul")
+display_name = "Hero"
+class_title = "Hero"
+is_legend = true
+max_hp = 260
+max_mp = 90
+max_sta = 100
+strength = 30
+intelligence = 28
+defense = 24
+resistance = 24
+speed = 20
+metadata/_custom_type_script = "uid://bbkdu61bivi7b"

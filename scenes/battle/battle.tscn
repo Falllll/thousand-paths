@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://dg2lclr6ljcjn"]
 
 [ext_resource type="Script" uid="uid://cmpd5ny4tdfqy" path="res://scenes/battle/battle.gd" id="1_7gynk"]
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="2_pll4o"]
+[ext_resource type="Resource" uid="uid://cin8f27o3est8" path="res://data/characters/liberation.tres" id="3_py4tk"]
+[ext_resource type="Resource" uid="uid://df4ov8l12fbxl" path="res://data/characters/revolver_knight.tres" id="4_agsc7"]
+[ext_resource type="Resource" uid="uid://dh5dvhax36pqf" path="res://data/characters/pyromancer.tres" id="5_oiw7q"]
+[ext_resource type="Resource" uid="uid://wv57sppquon0" path="res://data/characters/dancer.tres" id="6_fisqk"]
+[ext_resource type="Resource" uid="uid://bl58ai6epiai2" path="res://data/characters/hero.tres" id="7_mxe8n"]
 
 [node name="battle" type="Node2D" unique_id=924742534]
 script = ExtResource("1_7gynk")
+party = Array[ExtResource("2_pll4o")]([ExtResource("3_py4tk"), ExtResource("4_agsc7"), ExtResource("5_oiw7q"), ExtResource("6_fisqk"), ExtResource("7_mxe8n")])

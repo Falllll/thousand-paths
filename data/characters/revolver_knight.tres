@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://df4ov8l12fbxl"]
+
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="1_7jheg"]
+
+[resource]
+script = ExtResource("1_7jheg")
+display_name = "Revolver"
+class_title = "Revolver Knight"
+tier = 5
+max_hp = 240
+max_mp = 60
+max_sta = 110
+strength = 34
+intelligence = 12
+defense = 22
+resistance = 15
+speed = 24
+metadata/_custom_type_script = "uid://bbkdu61bivi7b"

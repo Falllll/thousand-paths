@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://dh5dvhax36pqf"]
+
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="1_jda75"]
+
+[resource]
+script = ExtResource("1_jda75")
+display_name = "Pyro"
+class_title = "Pyromancer"
+tier = 4
+max_hp = 160
+max_mp = 140
+max_sta = 40
+strength = 8
+intelligence = 36
+defense = 12
+resistance = 26
+speed = 16
+metadata/_custom_type_script = "uid://bbkdu61bivi7b"

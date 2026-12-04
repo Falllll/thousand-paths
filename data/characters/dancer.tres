@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://wv57sppquon0"]
+
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="1_gurql"]
+
+[resource]
+script = ExtResource("1_gurql")
+display_name = "Dancer"
+class_title = "Dancer"
+tier = 3
+max_hp = 180
+max_mp = 100
+max_sta = 80
+strength = 14
+intelligence = 20
+defense = 14
+resistance = 20
+speed = 28
+metadata/_custom_type_script = "uid://bbkdu61bivi7b"

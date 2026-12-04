@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cin8f27o3est8"]
+
+[ext_resource type="Script" uid="uid://bbkdu61bivi7b" path="res://data/character_data.gd" id="1_m6nay"]
+
+[resource]
+script = ExtResource("1_m6nay")
+display_name = "MC"
+class_title = "The Liberation"
+tier = 6
+max_hp = 320
+max_mp = 60
+max_sta = 120
+strength = 40
+defense = 30
+resistance = 15
+speed = 18
+metadata/_custom_type_script = "uid://bbkdu61bivi7b"
