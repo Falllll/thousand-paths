@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cfpr3jtj0ow1p"]
+
+[ext_resource type="Script" uid="uid://bygu76v0ix5su" path="res://scenes/battle/member_panel.gd" id="1_v5twj"]
+
+[node name="MemberPanel" type="PanelContainer" unique_id=1051083220]
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 3
+script = ExtResource("1_v5twj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=999792432]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="VBoxContainer" unique_id=1795804646]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ClassLabel" type="Label" parent="VBoxContainer" unique_id=822053861]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HpLabel" type="Label" parent="VBoxContainer" unique_id=1425565711]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HpBar" type="ProgressBar" parent="VBoxContainer" unique_id=199341168]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false
+
+[node name="MpLabel" type="Label" parent="VBoxContainer" unique_id=2127262033]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MpBar" type="ProgressBar" parent="VBoxContainer" unique_id=1178660056]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false
+
+[node name="StaLabel" type="Label" parent="VBoxContainer" unique_id=1205927437]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="StaBar" type="ProgressBar" parent="VBoxContainer" unique_id=1248253987]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false

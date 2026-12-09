@@ -11,3 +11,14 @@
 [node name="battle" type="Node2D" unique_id=924742534]
 script = ExtResource("1_7gynk")
 party = Array[ExtResource("2_pll4o")]([ExtResource("3_py4tk"), ExtResource("4_agsc7"), ExtResource("5_oiw7q"), ExtResource("6_fisqk"), ExtResource("7_mxe8n")])
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1283250807]
+
+[node name="PartyRow" type="HBoxContainer" parent="CanvasLayer" unique_id=297465429]
+unique_name_in_owner = true
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
