@@ -15,10 +15,19 @@ run/main_scene="uid://dg2lclr6ljcjn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+DiscordRPCLoader="*uid://cral4eq22u0v7"
+DiscordPresence="*uid://d7ipqkaqopf8"
+
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/discord-rpc-gd/plugin.cfg")
 
 [physics]
 

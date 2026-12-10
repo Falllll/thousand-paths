@@ -1,3 +1,22 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Imported translations (generated from CSV files)
+*.translation
+
+# Export output
+/builds/
+
+# Temp copies of in-use addon libraries
+addons/discord-rpc-gd/bin/*/~*
+
+# Blender backup files
+*.blend1
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.vscode/
